@@ -1,0 +1,24 @@
+LA1C RESULTS — Plain HTML vs Bootstrap
+Name / class:
+
+Part     | What changed with Bootstrap        | Classes that did it
+Buttons  | Buttons are now coloured and have a comfortable layout     | btn, btn-primary, btn-outline-secondary, btn-success
+Card     | Framed card, with shadow and image matching width     | card, card-body, card-img-top, shadow-sm
+Table    | Striped rows and has a hover effect     | table, table-striped, table-hover
+Grid     | 1 column stacked box on phone     | row, col-12, col-md-6, col-lg-3
+Navbar   | Hidden links behind ☰ button     | navbar, navbar-expand-lg, navbar-toggler, collapse, navbae-collapse
+Alert    | General yellow box with a close button yes alert function      | alert, alert-warning, alert-dismissible, btn-close
+Modal    | Pop-up at the top of the page with a dark background     | modal, modal-dialog, modal-content
+
+At phone width (375 px):
+- Plain blocks     : everything stays in one column, with small default buttons, no frame, and a long row of links.
+- Bootstrap blocks : grid shows 1 box per row, navbar collapses into ☰, and buttons,cards and alerts look neat and are easy to tap.
+
+Parts that needed Bootstrap JavaScript (bootstrap.bundle.min.js):
+- Navbar (the ☰ toggle to open and close the links), Alert (the × close button), and Modal (opening and closing the pop-up). These use data-bs-toggle, data-bs-dismiss and data-bs-target, which only work with the JavaScript.
+
+Which classes made the biggest difference, and why?
+- The grid classes (row, col-12, col-md-6, col-lg-3) made the biggest difference, because one set of classes makes the layout change by itself on phone, tablet and desktop, which needs a lot of custom CSS in plain HTML. The btn classes also helped a lot because they give a professional look with one class.
+
+One situation where Bootstrap might not be the best choice:
+- When a website needs a very unique custom design or must load as fast as possible, because Bootstrap adds extra CSS and JavaScript files that increase page size, and many sites end up looking alike.
